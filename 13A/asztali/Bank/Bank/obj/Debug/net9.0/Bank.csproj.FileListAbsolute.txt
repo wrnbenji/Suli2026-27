@@ -1,0 +1,15 @@
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.GeneratedMSBuildEditorConfig.editorconfig
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.AssemblyInfoInputs.cache
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.AssemblyInfo.cs
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.csproj.CoreCompileInputs.cache
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.sourcelink.json
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\bin\Debug\net9.0\Bank.exe
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\bin\Debug\net9.0\Bank.deps.json
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\bin\Debug\net9.0\Bank.runtimeconfig.json
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\bin\Debug\net9.0\Bank.dll
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\bin\Debug\net9.0\Bank.pdb
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.dll
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\refint\Bank.dll
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.pdb
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\Bank.genruntimeconfig.cache
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Bank\Bank\obj\Debug\net9.0\ref\Bank.dll
