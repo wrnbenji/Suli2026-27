@@ -3,32 +3,72 @@
   "WorkspaceRootPath": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\wwwroot\\css\\autokolcsonzo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\wwwroot\\css\\autokolcsonzo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\szabad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\szabad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\ujkategoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\ujkategoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\autokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\autokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\ugyfel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\models\\ugyfel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\controllers\\ugyfelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\controllers\\ugyfelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\szabad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\szabad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\ugyfel\\ujugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\ugyfel\\ujugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\ujkategoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\ujkategoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\osszesauto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\osszesauto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\ujgyarto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\ujgyarto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\controllers\\autocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\controllers\\autocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\berles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\models\\berles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\autokolcsonzodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\autokolcsonzodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\iautokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\iautokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\autokolcsonzoweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\autokolcsonzoweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\wwwroot\\css\\autokolcsonzo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\wwwroot\\css\\autokolcsonzo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -39,34 +79,6 @@
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\ugyfel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\autokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\autokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\controllers\\autocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\controllers\\autocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\ugyfel\\ujugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\ugyfel\\ujugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\iautokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\iautokolcsonzoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\ugyfel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\models\\ugyfel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\auto\\osszesauto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\auto\\osszesauto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\views\\ugyfel\\osszesugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\ugyfel\\osszesugyfel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -75,24 +87,12 @@
       "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoweb\\autokolcsonzoweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C74FD0C1-5D9A-431D-B9F6-D1CBC041F5F1}|AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj|solutionrelative:autokolcsonzoweb\\autokolcsonzoweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F72FA1A4-EB5E-4D7C-B3C4-3B88ADAC5E52}|AutoKolcsonzoConsole\\AutoKolcsonzoConsole.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzoconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F72FA1A4-EB5E-4D7C-B3C4-3B88ADAC5E52}|AutoKolcsonzoConsole\\AutoKolcsonzoConsole.csproj|solutionrelative:autokolcsonzoconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\services\\autokolcsonzodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\services\\autokolcsonzodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\models\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\berles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|solutionrelative:autokolcsonzo\\models\\berles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{48F858AC-8CCC-4AE1-8900-A147778DD9AD}|AutoKolcsonzo\\AutoKolcsonzoLibrary.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\autokolcsonzo\\autokolcsonzo\\models\\gyarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -134,24 +134,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 16,
               "Title": "autokolcsonzo.css",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\wwwroot\\css\\autokolcsonzo.css",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\wwwroot\\css\\autokolcsonzo.css",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\wwwroot\\css\\autokolcsonzo.css",
               "RelativeToolTip": "AutoKolcsonzoWEB\\wwwroot\\css\\autokolcsonzo.css",
-              "ViewState": "AgIAAB4DAAAAAAAAAAAiwEIDAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACIDAAAAAAAAAAAQwEIDAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-11-16T11:28:29.197Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "UjGyarto.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Auto\\UjGyarto.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Auto\\UjGyarto.cshtml",
@@ -164,7 +164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "UjKategoria.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Auto\\UjKategoria.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Auto\\UjKategoria.cshtml",
@@ -177,7 +177,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 7,
               "Title": "OsszesAuto.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Auto\\OsszesAuto.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Auto\\OsszesAuto.cshtml",
@@ -190,7 +190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 18,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Ugyfel\\Index.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Ugyfel\\Index.cshtml",
@@ -198,12 +198,11 @@
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Ugyfel\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-16T10:40:42.874Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:40:42.874Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "OsszesUgyfel.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Ugyfel\\OsszesUgyfel.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Ugyfel\\OsszesUgyfel.cshtml",
@@ -211,13 +210,12 @@
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Ugyfel\\OsszesUgyfel.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAgwBUAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-16T10:28:31.575Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:28:31.575Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "AutoKolcsonzoWEB",
+              "DocumentIndex": 14,
+              "Title": "AutoKolcsonzoWEB.csproj",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\AutoKolcsonzoWEB.csproj",
@@ -229,20 +227,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 5,
               "Title": "UjUgyfel.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Ugyfel\\UjUgyfel.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Ugyfel\\UjUgyfel.cshtml",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Ugyfel\\UjUgyfel.cshtml",
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Ugyfel\\UjUgyfel.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-16T10:23:25.55Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Home\\Privacy.cshtml",
@@ -250,18 +248,17 @@
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Home\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-16T10:11:42.464Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:11:42.464Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "UgyfelController.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Controllers\\UgyfelController.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Controllers\\UgyfelController.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Controllers\\UgyfelController.cs",
               "RelativeToolTip": "AutoKolcsonzoWEB\\Controllers\\UgyfelController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCAAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-09T13:20:28.52Z",
               "EditorCaption": ""
@@ -280,7 +277,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 17,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Shared\\_Layout.cshtml",
@@ -288,12 +285,11 @@
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAC0AAAAAAAAAAAAswFAAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-09T12:04:52.186Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T12:04:52.186Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Szabad.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Auto\\Szabad.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Auto\\Szabad.cshtml",
@@ -317,7 +313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 10,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Controllers\\HomeController.cs",
@@ -330,13 +326,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "AutoController.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Controllers\\AutoController.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Controllers\\AutoController.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Controllers\\AutoController.cs",
               "RelativeToolTip": "AutoKolcsonzoWEB\\Controllers\\AutoController.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAwwDUAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCsAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-09T11:14:37.752Z",
               "EditorCaption": ""
@@ -356,13 +352,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "AutoKolcsonzoWEB\\Views\\Home\\Index.cshtml",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoWEB\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "AutoKolcsonzoWEB\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAABcAAAAAAAAAAAAswDoAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-09T11:13:59.85Z",
               "EditorCaption": ""
@@ -405,7 +401,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzoConsole\\Program.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzoConsole\\Program.cs",
@@ -413,46 +409,46 @@
               "RelativeToolTip": "AutoKolcsonzoConsole\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T11:52:38.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-04T11:52:38.355Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 1,
               "Title": "AutokolcsonzoService.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\AutokolcsonzoService.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Services\\AutokolcsonzoService.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\AutokolcsonzoService.cs",
               "RelativeToolTip": "AutoKolcsonzo\\Services\\AutokolcsonzoService.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAYwFYAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwFwAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T09:46:52.207Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "IAutokolcsonzoService.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\IAutokolcsonzoService.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Services\\IAutokolcsonzoService.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\IAutokolcsonzoService.cs",
               "RelativeToolTip": "AutoKolcsonzo\\Services\\IAutokolcsonzoService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T09:45:59.893Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 12,
               "Title": "AutokolcsonzoDbContext.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\AutokolcsonzoDbContext.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Services\\AutokolcsonzoDbContext.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Services\\AutokolcsonzoDbContext.cs",
               "RelativeToolTip": "AutoKolcsonzo\\Services\\AutokolcsonzoDbContext.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T09:41:47.891Z"
+              "WhenOpened": "2026-11-04T09:41:47.891Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -468,7 +464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 11,
               "Title": "Berles.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Models\\Berles.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Models\\Berles.cs",
@@ -476,11 +472,12 @@
               "RelativeToolTip": "AutoKolcsonzo\\Models\\Berles.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T09:37:09.469Z"
+              "WhenOpened": "2026-11-04T09:37:09.469Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 3,
               "Title": "Ugyfel.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Models\\Ugyfel.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Models\\Ugyfel.cs",
@@ -493,7 +490,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Auto.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\AutoKolcsonzo\\AutoKolcsonzo\\Models\\Auto.cs",
               "RelativeDocumentMoniker": "AutoKolcsonzo\\Models\\Auto.cs",

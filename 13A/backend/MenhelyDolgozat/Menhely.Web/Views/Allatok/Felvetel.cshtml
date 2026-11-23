@@ -1,0 +1,16 @@
+﻿<form method="post">
+    @Html.AntiForgeryToken()
+    <lable>Név</lable>
+    <input type="text" name="Nev" id="Nev" for="Nev" required />
+    <label>fajId</label>
+    <input type="number" name="FajId" id="FajId" for="FajId" required />
+    <label>Születési év</label>
+    <input type="number" name="SzuletesiEv" id="SzuletesiEv" for="SzuletesiEV" required />
+    <label>Nem</label>
+    <input type="text" name="Nem" id="Nem" for="Nem" required />
+    <label>Leírás</label>
+    <input type="text" name="Leiras" id="Leiras" for="Leiras" required />
+
+    <input type="submit" name="name" value="Beküldés" />
+
+</form>

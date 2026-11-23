@@ -1,0 +1,41 @@
+﻿@model List<Orokbefogadas>
+@{
+    ViewData["Title"] = "Statisztika";
+}
+
+<p>Örökbe fogadott: @Model.Count() állat</p>
+
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Nincs megjeleníthető állat.</div>
+}
+else
+{
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-success">
+            <tr>
+                <th>Dátum</th>
+                <th>Állat neve</th>
+                <th>Faj</th>
+                <th>Gazdi neve</th>
+                
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i =0; i<5; i++)
+            {
+                <tr>
+                    <td>@Model[i].Datum</td>
+                        
+                    <td>@Model[i].Allat.Nev</td>
+                    <td>@Model[i].Allat.Faj.Nev</td>
+                    <td>@Model[i].GazdiNev</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    
+}

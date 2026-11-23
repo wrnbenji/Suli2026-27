@@ -1,0 +1,57 @@
+@model Allat
+@{
+    ViewData["Title"] = Model.Nev;
+}
+
+<h1>@Model.Nev</h1>
+
+<div class="row">
+    <div class="col-md-7">
+        <div class="card mb-3">
+            <div class="card-header bg-success text-white">Adatok</div>
+            <div class="card-body">
+                <dl class="row mb-0">
+                    <dt class="col-sm-4">Faj</dt>
+                    <dd class="col-sm-8">@(Model.Faj?.Nev ?? "(nincs betöltve)")</dd>
+
+                    <dt class="col-sm-4">Nem</dt>
+                    <dd class="col-sm-8">@(Model.Nem == "H" ? "hím" : "nőstény")</dd>
+
+                    <dt class="col-sm-4">Születési év</dt>
+                    <dd class="col-sm-8">@Model.SzuletesiEv (@(DateTime.Now.Year - Model.SzuletesiEv) éves)</dd>
+
+                    <dt class="col-sm-4">Bekerülés</dt>
+                    <dd class="col-sm-8">@Model.Bekerules.ToString("yyyy.MM.dd.")</dd>
+
+                    <dt class="col-sm-4">Leírás</dt>
+                    <dd class="col-sm-8">@(string.IsNullOrWhiteSpace(Model.Leiras) ? "–" : Model.Leiras)</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-5">
+        <div class="card mb-3">
+            <div class="card-header">Örökbefogadás</div>
+            <div class="card-body">
+                @if (Model.Orokbefogadva && Model.Orokbefogadas != null)
+                {
+                    <p class="mb-1"><strong>Gazdi:</strong> @Model.Orokbefogadas.GazdiNev</p>
+                    <p class="mb-1"><strong>Telefon:</strong> @Model.Orokbefogadas.GazdiTelefon</p>
+                    <p class="mb-0"><strong>Dátum:</strong> @Model.Orokbefogadas.Datum.ToString("yyyy.MM.dd.")</p>
+                }
+                else if (Model.Orokbefogadva)
+                {
+                    <p class="mb-0 text-muted">Örökbefogadva (a gazdi adatai nincsenek betöltve).</p>
+                }
+                else
+                {
+                    <p>@Model.Nev még gazdira vár.</p>
+                    <a class="btn btn-success" asp-action="Orokbefogad" asp-route-id="@Model.Id">Örökbefogadom</a>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<a class="btn btn-outline-secondary" asp-action="Index">&larr; Vissza a listához</a>

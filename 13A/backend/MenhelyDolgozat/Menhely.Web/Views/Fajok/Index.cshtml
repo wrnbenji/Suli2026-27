@@ -1,0 +1,42 @@
+﻿@model IEnumerable<Faj>
+@{
+    ViewData["Title"] = "Állatok";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Állatok</h1>
+    <a class="btn btn-success" asp-action="Felvetel">+ Új állat felvétele</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Nincs megjeleníthető állat.</div>
+}
+else
+{
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-success">
+            <tr>
+
+                <th>Faj neve</th>
+                <th>Állatok Száma</th>
+                <th>Gazdira várók száma</th>
+
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var faj in Model)
+            {
+                <tr>
+                    <td class="fw-semibold">@faj.Nev</td>
+                    <td>@faj.Allatok.Count</td>
+                    <td>@faj.Allatok.Where(o => o.Orokbefogadva == true).Count()</td>
+
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <p class="text-muted">Összesen: @Model.Count() állat</p>
+}

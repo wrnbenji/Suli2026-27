@@ -1,0 +1,57 @@
+@model IEnumerable<Allat>
+@{
+    ViewData["Title"] = "Állatok";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Állatok</h1>
+    <a class="btn btn-success" asp-action="Felvetel">+ Új állat felvétele</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Nincs megjeleníthető állat.</div>
+}
+else
+{
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-success">
+            <tr>
+                <th>Név</th>
+                <th>Faj</th>
+                <th>Nem</th>
+                <th>Kor</th>
+                <th>Bekerülés</th>
+                <th>Állapot</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var allat in Model)
+            {
+                <tr>
+                    <td class="fw-semibold">@allat.Nev</td>
+                    <td>@allat.Faj?.Nev</td>
+                    <td>@(allat.Nem == "H" ? "hím" : "nőstény")</td>
+                    <td>@(DateTime.Now.Year - allat.SzuletesiEv) év</td>
+                    <td>@allat.Bekerules.ToString("yyyy.MM.dd.")</td>
+                    <td>
+                        @if (allat.Orokbefogadva)
+                        {
+                            <span class="badge bg-secondary">Örökbefogadva</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-success">Gazdira vár</span>
+                        }
+                    </td>
+                    <td class="text-end">
+                        <a class="btn btn-sm btn-outline-primary" asp-action="Reszletek" asp-route-id="@allat.Id">Részletek</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <p class="text-muted">Összesen: @Model.Count() állat</p>
+}

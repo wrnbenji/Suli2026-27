@@ -1,0 +1,51 @@
+@model Orokbefogadas
+@*
+    Előre elkészített view – a controller action a tanuló feladata.
+    A view egy Orokbefogadas objektumot vár, amelynek
+      - AllatId  : az örökbefogadandó állat azonosítója,
+      - Allat    : maga az állat (a fajjal együtt betöltve!),
+      - Datum    : alapértelmezett dátum (mai nap).
+*@
+@{
+    var allat = Model.Allat!;
+    ViewData["Title"] = $"{allat.Nev} örökbefogadása";
+}
+
+<h1>@allat.Nev örökbefogadása</h1>
+<p class="text-muted">
+    @allat.Faj?.Nev, @(allat.Nem == "H" ? "hím" : "nőstény"), született: @allat.SzuletesiEv,
+    bekerült: @allat.Bekerules.ToString("yyyy.MM.dd.")
+</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Orokbefogad" asp-route-id="@allat.Id" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="GazdiNev" class="form-label"></label>
+                <input asp-for="GazdiNev" class="form-control" />
+                <span asp-validation-for="GazdiNev" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GazdiTelefon" class="form-label"></label>
+                <input asp-for="GazdiTelefon" class="form-control" placeholder="+36 30 123 4567" />
+                <span asp-validation-for="GazdiTelefon" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Datum" class="form-label"></label>
+                <input asp-for="Datum" class="form-control" />
+                <span asp-validation-for="Datum" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-success">Örökbefogadás rögzítése</button>
+            <a asp-action="Reszletek" asp-route-id="@allat.Id" class="btn btn-outline-secondary">Mégse</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+}

@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\statisztika\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\statisztika\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\fajok\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\fajok\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\controllers\\statisztikacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\controllers\\statisztikacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\models\\faj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\models\\faj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\models\\orokbefogadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\models\\orokbefogadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\controllers\\fajokcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\controllers\\fajokcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\controllers\\allatokcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\controllers\\allatokcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\allatok\\felvetel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\allatok\\felvetel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\allatok\\orokbefogad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\allatok\\orokbefogad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\allatok\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\allatok\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\views\\allatok\\reszletek.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\views\\allatok\\reszletek.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\data\\menhelycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\data\\menhelycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\models\\allat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\models\\allat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\menhelydolgozat\\menhely.web\\menhely.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5BC9779A-D428-4772-AEC0-B633F2E2543D}|Menhely.Web\\Menhely.Web.csproj|solutionrelative:menhely.web\\menhely.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T12:13:32.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Statisztika\\Index.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Statisztika\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Statisztika\\Index.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Statisztika\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T12:09:44.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatisztikaController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\StatisztikaController.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Controllers\\StatisztikaController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\StatisztikaController.cs",
+              "RelativeToolTip": "Menhely.Web\\Controllers\\StatisztikaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:09:29.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Felvetel.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Felvetel.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Allatok\\Felvetel.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Felvetel.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Allatok\\Felvetel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:44:02.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Fajok\\Index.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Fajok\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Fajok\\Index.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Fajok\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:36:00.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FajokController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\FajokController.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Controllers\\FajokController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\FajokController.cs",
+              "RelativeToolTip": "Menhely.Web\\Controllers\\FajokController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:34:44.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Program.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Program.cs",
+              "RelativeToolTip": "Menhely.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:28:10.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Orokbefogad.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Orokbefogad.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Allatok\\Orokbefogad.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Orokbefogad.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Allatok\\Orokbefogad.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:23:03.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Reszletek.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Reszletek.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Allatok\\Reszletek.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Reszletek.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Allatok\\Reszletek.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:17:17.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AllatokController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\AllatokController.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Controllers\\AllatokController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\AllatokController.cs",
+              "RelativeToolTip": "Menhely.Web\\Controllers\\AllatokController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:10:08.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Index.cshtml",
+              "RelativeDocumentMoniker": "Menhely.Web\\Views\\Allatok\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Views\\Allatok\\Index.cshtml",
+              "RelativeToolTip": "Menhely.Web\\Views\\Allatok\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:07:03.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MenhelyContext.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Data\\MenhelyContext.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Data\\MenhelyContext.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Data\\MenhelyContext.cs",
+              "RelativeToolTip": "Menhely.Web\\Data\\MenhelyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:41.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Faj.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Faj.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Models\\Faj.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Faj.cs",
+              "RelativeToolTip": "Menhely.Web\\Models\\Faj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:38.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Orokbefogadas.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Orokbefogadas.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Models\\Orokbefogadas.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Orokbefogadas.cs",
+              "RelativeToolTip": "Menhely.Web\\Models\\Orokbefogadas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:37.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Menhely.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:36.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Menhely.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:12.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Allat.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Allat.cs",
+              "RelativeDocumentMoniker": "Menhely.Web\\Models\\Allat.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Models\\Allat.cs",
+              "RelativeToolTip": "Menhely.Web\\Models\\Allat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:04:08.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Menhely.Web",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Menhely.Web.csproj",
+              "RelativeDocumentMoniker": "Menhely.Web\\Menhely.Web.csproj",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\MenhelyDolgozat\\Menhely.Web\\Menhely.Web.csproj",
+              "RelativeToolTip": "Menhely.Web\\Menhely.Web.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-23T11:04:06.167Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
