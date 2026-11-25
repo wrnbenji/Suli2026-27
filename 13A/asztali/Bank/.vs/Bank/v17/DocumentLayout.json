@@ -11,8 +11,8 @@
       "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\delegatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\bank\\bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\bank\\bank\\ertestito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\ertestito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\bank\\bank\\kivonat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,8 +23,8 @@
       "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\szamla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\bank\\bank\\ertestito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\ertestito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\bank\\bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6234B657-780E-4D1B-A832-870632038550}|Bank\\Bank.csproj|solutionrelative:bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -51,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Ertestito.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\Bank\\Bank\\Ertestito.cs",
               "RelativeDocumentMoniker": "Bank\\Ertestito.cs",
@@ -70,7 +70,7 @@
               "RelativeDocumentMoniker": "Bank\\Szamla.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\Bank\\Bank\\Szamla.cs",
               "RelativeToolTip": "Bank\\Szamla.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACoAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-18T09:41:30.922Z",
               "EditorCaption": ""
@@ -83,7 +83,7 @@
               "RelativeDocumentMoniker": "Bank\\Bemenet.cs",
               "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\Bank\\Bank\\Bemenet.cs",
               "RelativeToolTip": "Bank\\Bemenet.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAowCwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-18T09:41:13.121Z",
               "EditorCaption": ""
@@ -103,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\Bank\\Bank\\Program.cs",
               "RelativeDocumentMoniker": "Bank\\Program.cs",

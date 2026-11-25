@@ -1,0 +1,5 @@
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Raktarkezeolo\Raktarkezeolo\obj\Debug\net9.0\Raktarkezeolo.GeneratedMSBuildEditorConfig.editorconfig
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Raktarkezeolo\Raktarkezeolo\obj\Debug\net9.0\Raktarkezeolo.AssemblyInfoInputs.cache
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Raktarkezeolo\Raktarkezeolo\obj\Debug\net9.0\Raktarkezeolo.AssemblyInfo.cs
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Raktarkezeolo\Raktarkezeolo\obj\Debug\net9.0\Raktarkezeolo.csproj.CoreCompileInputs.cache
+D:\users\wb5053\Documents\Suli2026-27\13A\asztali\Raktarkezeolo\Raktarkezeolo\obj\Debug\net9.0\Raktarkezeolo.sourcelink.json
