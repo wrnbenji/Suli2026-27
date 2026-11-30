@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\controllers\\orokbeadascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\controllers\\orokbeadascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\models\\allatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\models\\allatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\views\\orokbeadas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\views\\orokbeadas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\models\\orokbeadasok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\models\\orokbeadasok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\dto\\allatokdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\dto\\allatokdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\models\\fajok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\models\\fajok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\models\\orokbeadascontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\models\\orokbeadascontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\allatokmenhely.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\allatokmenhely.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\backend\\allatokmenhely\\allatokmenhely\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8897D93B-C76B-42D8-89F6-F442798F4BD1}|AllatokMenhely\\AllatokMenhely.csproj|solutionrelative:allatokmenhely\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AllatokMenhely\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T13:12:27.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AllatokMenhely\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T12:46:06.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "AllatokMenhely\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T12:27:18.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Orokbeadas\\Index.cshtml",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Views\\Orokbeadas\\Index.cshtml",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Views\\Orokbeadas\\Index.cshtml",
+              "RelativeToolTip": "AllatokMenhely\\Views\\Orokbeadas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T12:02:40.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AllatokDTO.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\DTO\\AllatokDTO.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\DTO\\AllatokDTO.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\DTO\\AllatokDTO.cs",
+              "RelativeToolTip": "AllatokMenhely\\DTO\\AllatokDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T11:57:43.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AllatokMenhely",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\AllatokMenhely.csproj",
+              "RelativeDocumentMoniker": "AllatokMenhely\\AllatokMenhely.csproj",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\AllatokMenhely.csproj",
+              "RelativeToolTip": "AllatokMenhely\\AllatokMenhely.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T11:57:14.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrokbeadasController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Controllers\\OrokbeadasController.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Controllers\\OrokbeadasController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Controllers\\OrokbeadasController.cs",
+              "RelativeToolTip": "AllatokMenhely\\Controllers\\OrokbeadasController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA2wCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T11:56:35.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AllatokMenhely\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:43.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\appsettings.json",
+              "RelativeDocumentMoniker": "AllatokMenhely\\appsettings.json",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\appsettings.json",
+              "RelativeToolTip": "AllatokMenhely\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T10:49:55.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Orokbeadasok.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Orokbeadasok.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Models\\Orokbeadasok.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Orokbeadasok.cs",
+              "RelativeToolTip": "AllatokMenhely\\Models\\Orokbeadasok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:50.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Fajok.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Fajok.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Models\\Fajok.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Fajok.cs",
+              "RelativeToolTip": "AllatokMenhely\\Models\\Fajok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:46.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Allatok.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Allatok.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Models\\Allatok.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\Allatok.cs",
+              "RelativeToolTip": "AllatokMenhely\\Models\\Allatok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:45.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "AllatokMenhely\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:44.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrokbeadasContext.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\OrokbeadasContext.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Models\\OrokbeadasContext.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Models\\OrokbeadasContext.cs",
+              "RelativeToolTip": "AllatokMenhely\\Models\\OrokbeadasContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:28:31.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Program.cs",
+              "RelativeDocumentMoniker": "AllatokMenhely\\Program.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\backend\\AllatokMenhely\\AllatokMenhely\\Program.cs",
+              "RelativeToolTip": "AllatokMenhely\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:19:08.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
