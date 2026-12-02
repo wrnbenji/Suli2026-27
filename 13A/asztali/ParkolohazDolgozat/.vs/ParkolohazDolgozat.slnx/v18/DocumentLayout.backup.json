@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\parkolohazdolgozat\\parkolohazdolgozat\\delegatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|solutionrelative:parkolohazdolgozat\\delegatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\parkolohazdolgozat\\parkolohazdolgozat\\naplo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|solutionrelative:parkolohazdolgozat\\naplo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\parkolohazdolgozat\\parkolohazdolgozat\\sorompo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|solutionrelative:parkolohazdolgozat\\sorompo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\parkolohazdolgozat\\parkolohazdolgozat\\parkolohaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|solutionrelative:parkolohazdolgozat\\parkolohaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|d:\\users\\wb5053\\documents\\suli2026-27\\13a\\asztali\\parkolohazdolgozat\\parkolohazdolgozat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82936911-8543-45E0-A97E-71427AC6D041}|ParkolohazDolgozat\\ParkolohazDolgozat.csproj|solutionrelative:parkolohazdolgozat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Naplo.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Naplo.cs",
+              "RelativeDocumentMoniker": "ParkolohazDolgozat\\Naplo.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Naplo.cs*",
+              "RelativeToolTip": "ParkolohazDolgozat\\Naplo.cs*",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:28:17.259Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sorompo.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Sorompo.cs",
+              "RelativeDocumentMoniker": "ParkolohazDolgozat\\Sorompo.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Sorompo.cs",
+              "RelativeToolTip": "ParkolohazDolgozat\\Sorompo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:28:02.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Parkolohaz.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Parkolohaz.cs",
+              "RelativeDocumentMoniker": "ParkolohazDolgozat\\Parkolohaz.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Parkolohaz.cs*",
+              "RelativeToolTip": "ParkolohazDolgozat\\Parkolohaz.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwEUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:27:45.57Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delegatek.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Delegatek.cs",
+              "RelativeDocumentMoniker": "ParkolohazDolgozat\\Delegatek.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Delegatek.cs",
+              "RelativeToolTip": "ParkolohazDolgozat\\Delegatek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:27:28.481Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Program.cs",
+              "RelativeDocumentMoniker": "ParkolohazDolgozat\\Program.cs",
+              "ToolTip": "D:\\users\\wb5053\\Documents\\Suli2026-27\\13A\\asztali\\ParkolohazDolgozat\\ParkolohazDolgozat\\Program.cs*",
+              "RelativeToolTip": "ParkolohazDolgozat\\Program.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:26:25.245Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

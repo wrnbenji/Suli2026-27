@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Raktarkezeolo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b419ace868a22f81f27321ea23ad892d83f83b5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd1675cc94a2cb4dec4b6cfd833ceaf6907cab86")]
 [assembly: System.Reflection.AssemblyProductAttribute("Raktarkezeolo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Raktarkezeolo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
