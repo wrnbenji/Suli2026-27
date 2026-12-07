@@ -1,0 +1,48 @@
+@model Auto
+@{
+    ViewData["Title"] = "Új autó";
+
+    //EZT MAJD EGY VIEWDATA-ban kell átadni, ez a kód itt ideiglenes
+    var uzemanyagok = new[] { "benzin", "dízel", "hibrid", "elektromos" };
+}
+
+<h1>Új autó rögzítése</h1>
+
+
+        <form asp-action="Uj" method="post">
+            
+
+           
+                <label asp-for="Rendszam" >Rendszám</label>
+                <input asp-for="Rendszam"  placeholder="ABC-123" /> <br />
+           
+           
+                <label asp-for="Marka">Márka</label>
+                <input asp-for="Marka" /><br />
+
+                    
+
+                 <label asp-for="Modell">Modell</label>
+                 <input asp-for="Modell" /><br />
+                    
+                 <label asp-for="Evjarat">Évjárat</label>
+                 <input asp-for="Evjarat" /><br />
+                 
+               
+                <label asp-for="NapiDij">Nap Díj</label>
+                 <input asp-for="NapiDij" /><br />
+                    
+                <label asp-for="Uzemanyag">Üzemanyag</label>
+                <select asp-for="Uzemanyag" >
+                    <option value="">-- válassz --</option>
+                     @foreach (var u in uzemanyagok)
+                     {
+                        <option value="@u">@u</option>
+                     }
+                </select><br />
+               
+            
+
+            <button type="submit">Mentés</button>
+        </form>
+    

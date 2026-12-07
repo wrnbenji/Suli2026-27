@@ -1,0 +1,14 @@
+﻿@model List<Auto>
+
+@if (Model.Count == 0)
+{
+    <p>Nincs elérhető autó.</p>
+}
+else{
+
+foreach (var auto in Model)
+{
+    <p>@auto.Marka @auto.Modell <a asp-controller="Autok" asp-action="Reszletek" asp-route-guid="@auto.Guid">részletek</a></p>
+}
+}
+

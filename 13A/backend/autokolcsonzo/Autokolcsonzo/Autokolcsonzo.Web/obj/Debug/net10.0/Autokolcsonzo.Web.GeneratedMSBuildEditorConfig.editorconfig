@@ -1,0 +1,84 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.EntryPointFilePath = 
+build_property.RootNamespace = Autokolcsonzo.Web
+build_property.RootNamespace = Autokolcsonzo.Web
+build_property.ProjectDir = D:\users\wb5053\Documents\Suli2026-27\13A\backend\autokolcsonzo\Autokolcsonzo\Autokolcsonzo.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\users\wb5053\Documents\Suli2026-27\13A\backend\autokolcsonzo\Autokolcsonzo\Autokolcsonzo.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Autok/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0b2tcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Autok/Reszletek.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0b2tcUmVzemxldGVrLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Autok/Uj.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0b2tcVWouY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Kolcsonzesek/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS29sY3Nvbnplc2VrXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Ugyfelek/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWd5ZmVsZWtcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Ugyfelek/Reszletek.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWd5ZmVsZWtcUmVzemxldGVrLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Ugyfelek/Uj.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWd5ZmVsZWtcVWouY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/users/wb5053/Documents/Suli2026-27/13A/backend/autokolcsonzo/Autokolcsonzo/Autokolcsonzo.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-x1kiot17ye

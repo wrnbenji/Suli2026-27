@@ -1,0 +1,14 @@
+﻿@model List<Ugyfel>
+@if (Model.Count == 0)
+{
+    <p>Nincs elérhető ügyfél.</p>
+}
+else
+{
+
+    foreach (var ugyfel in Model)
+    {
+        <p>@ugyfel.Nev @ugyfel.Email <a asp-controller="Ugyfelek" asp-action="Reszletek" asp-route-guid="@ugyfel.Guid">részletek</a></p>
+    }
+}
+

@@ -1,0 +1,8 @@
+﻿@model List<Kolcsonzes>
+<h1>Aktív kölcsönzések</h1>
+
+@foreach (Kolcsonzes k in Model.Where(k => k.Kezdet.AddDays(k.Napok) > DateTime.Now && DateTime.Now < k.Kezdet.AddDays(k.Napok)))
+{
+    <p>@k.Auto.Marka @k.Auto.Modell - @k.Kezdet.ToString("yyyy-MM-dd") to @k.Kezdet.AddDays(k.Napok).ToString("yyyy-MM-dd")</p>
+}
+<h1>lejárt kölcsönzések</h1>
