@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Autokolcsonzo.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ce16e08b145b4811bb45737b15cf9015c4238d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b53993a24b4f3d3ffdee5dd3a132f0e28ee63e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Autokolcsonzo.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Autokolcsonzo.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

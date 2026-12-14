@@ -1,0 +1,39 @@
+﻿using Autokolcsonzo.Web.Data;
+using Autokolcsonzo.Web.Models;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace Autokolcsonzo.Web.Controllers
+{
+    public class KolcsonzesekController : Controller
+    {
+        AutokolcsonzoContext _context;
+        public KolcsonzesekController(AutokolcsonzoContext context)
+        {
+            _context = context;
+        }
+        public IActionResult Index()
+        {
+            return View(_context.Kolcsonzesek
+                .Include(k => k.Auto)
+                .ToList());
+        }
+        public IActionResult Kolcsonzes()
+        {
+
+            return View();
+        }
+
+
+        public List<Auto> SzabadAutok()
+        {
+            DateTime most = DateTime.Now;
+
+            return _context.Autok
+                .Where(a => !a.Kolcsonzesek.Any(k => k.Kezdet.AddDays(k.Napok) > most))
+                .ToList();
+
+
+        }
+    }
+}

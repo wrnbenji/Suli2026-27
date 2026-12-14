@@ -1,0 +1,43 @@
+﻿@using Autokolcsonzo.Web.DTOs
+@model KolcsonzesDTO
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    var ugyfelek = ViewData["ugyfelek"] as List<UgyfelekNeveDTO>;
+    var autok = ViewData["szabadAutok"] as List<AutoDTO>;
+
+
+
+}
+
+<form asp-action="Kolcsonzes" method="post">
+    <div class="form-group">
+        <label for="ugyfelId">Ügyfél:</label>
+        <select asp-for="UgyfelGuid" id="ugyfelId" class="form-control">
+            @foreach (var ugyfel in ugyfelek)
+            {
+                <option value="@ugyfel.Guid">@ugyfel.Nev</option>
+            }
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="autoId">Autó:</label>
+        
+            @foreach (var auto in autok)
+            {
+                <input asp-for="AutoGuid" type="radio"   value="@auto.guid"/>@auto.Marka  @auto.Modell <a asp-controller="Autok" asp-action="Reszletek" asp-route-guid="@auto.guid">részletek</a><br />
+            }
+        
+
+
+    </div>
+    <div class="form-group">
+        <input type="date" asp-for="Kezdet" /><br />
+        <input type="number"  asp-for="Napok" />
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Kölcsönzés</button>
+</form>
+
+
